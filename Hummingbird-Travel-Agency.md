@@ -5,15 +5,13 @@ An app that caters to hodophile enthusiasts.
 ## Summary:
 Your Ultimate Travel Companion Trailblazer, the go-to app for hodophiles, combines exploration and nature in one seamless experience. Whether you’re a seasoned traveler or simply seeking fresh air, Hummingbird Travel Agency’s essential tools enhance your adventures. From discovering the City of Light, with iconic attractions like the Eiffel Tower and the Louvre of Paris, France, or the French Polynesian island boasts tropical beauty, picturesque beaches, and luxurious resorts in Bora Bora. The world awaits-go explore! 
 ## 1. Project Description
-* **Title:** Trailblazer travel planner
+* **Title:** Hummingbird Travel planner
 * **Objective:** Develop an Android application to assist users with travel plans.
-* **Target Audience:** This app targets users who travel more than three or more times a year.
+* **Target Audience:** Targets users who travel more than three or more times a year.
 ## 2. Problem Addressing
 * Lack of Local Insights: Many travelers need help finding authentic local experiences when visiting a new place. They often rely on generic tourist guides or miss out on hidden gems.
-* Inefficient Trip Planning: Planning a trip involves juggling multiple aspects—flights, accommodations, activities, and transportation. An app that streamlines this process can save time and reduce stress.
-* Difficulty Finding Outdoor Activities: Adventure enthusiasts may find it challenging to discover suitable outdoor activities, hiking trails, or adventure sports in unfamiliar locations.
-* Social Connection: Solo travelers or those seeking group adventures might want a platform to connect with like-minded individuals or local guides.
-* Real-Time Navigation: An app that provides accurate real-time navigation during outdoor adventures (hiking, biking, etc.) can enhance safety and enjoyment.
+* Inefficient Trip Planning: Planning a trip involves juggling multiple aspects of destinations, flights, hotel accommodations, and transportation. An app that streamlines this process can save time and reduce stress.
+* Social Connection: Whether traveling solo or with a group of friends seeking adventures might want a platform to connect with like-minded individuals or local guides.
 ## 3. Platform
 * **Operating System**:
      * Android is the primary OS for mobile devices. You’ll build your app specifically for Android smartphones and tablets.
@@ -36,7 +34,7 @@ Your Ultimate Travel Companion Trailblazer, the go-to app for hodophiles, combin
      * APIs: Create APIs for features like flight search, hotel booking, and itinerary management.
      * Cloud Services: Use cloud platforms (e.g., AWS, Google Cloud, or Azure) for scalability and reliability.
 * **Additional Considerations**:
-     * Payment Gateway: If your app involves transactions (e.g., booking flights or accommodations), integrate a payment gateway (e.g., Stripe, PayPal).
+     * Payment Gateway: If your app involves transactions (e.g., booking flights or hotel accommodations), integrate a payment gateway (e.g., Master or Visa cards, etc.).
      * Push Notifications: Implement notifications for flight updates, booking confirmations, etc.
      * Analytics: Track user behavior, app performance, and engagement.
 ## 5. Functionality
